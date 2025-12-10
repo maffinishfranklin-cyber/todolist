@@ -1,0 +1,86 @@
+/* ---- ROOT WRAPPER ---- */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem;
+  text-align: center;
+  background: linear-gradient(135deg, #f8f9ff, #eef1ff);
+  border-radius: 24px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.9s ease;
+}
+
+/* ---- LOGO STYLE ---- */
+.logo {
+  height: 7em;
+  padding: 1.5em;
+  border-radius: 20px;
+  background: radial-gradient(circle at 30% 30%, #ffffff, #f0f2ff);
+  box-shadow: 0 10px 25px rgba(129, 140, 248, 0.3);
+  transition: transform 0.4s ease, filter 0.4s ease, box-shadow 0.4s ease;
+}
+
+.logo:hover {
+  transform: scale(1.08) rotate(2deg);
+  filter: drop-shadow(0 0 2.5em #646cffcc);
+  box-shadow: 0 14px 35px rgba(100, 108, 255, 0.4);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2.5em #61dafbcc);
+}
+
+/* ---- LOGO SPIN ---- */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg) scale(1);
+  }
+  to {
+    transform: rotate(360deg) scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ---- CARD ---- */
+.card {
+  padding: 2.2em;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(0,0,0,0.12);
+}
+
+/* ---- READ DOCS ---- */
+.read-the-docs {
+  color: #777;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  transition: color 0.2s ease, letter-spacing 0.3s ease;
+}
+
+.read-the-docs:hover {
+  color: #4a57ff;
+  letter-spacing: 0.6px;
+}
+
+/* ---- SMOOTH FADE ANIMATION ---- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
